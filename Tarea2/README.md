@@ -147,7 +147,7 @@ curl "http://127.0.0.1:5000/api/inventario?item=Pocion"
 
 **Frontend — consulta exitosa de "Pocion":**
 
-![alt text](capturas\image.png)
+![Resultado en el frontend](capturas/image.png)
 
 **Consola del backend — impresión recursiva de Prolog:**
 
@@ -163,7 +163,7 @@ Item: Llave
 127.0.0.1 - - [20/Aug/2026 21:31:52] "GET /api/inventario?item=Pocion HTTP/1.1" 200 -
 ```
 
-![alt text](capturas\image-1.png)
+![Log del backend](capturas/image-1.png)
 
 ## 7. Estructura del repositorio
 
