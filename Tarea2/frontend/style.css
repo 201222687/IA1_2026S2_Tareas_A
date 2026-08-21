@@ -1,0 +1,80 @@
+/* style.css
+   Tarea #2 - IA1. Estilos minimos para la interfaz de inventario. */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 0 16px;
+    background: #f4f4f9;
+    color: #222;
+}
+
+h1 {
+    color: #1a2b6d;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 1rem;
+    background: #1a2b6d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #101d4a;
+}
+
+#resultado {
+    background: white;
+    border-radius: 6px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+#resultado h2 {
+    margin-top: 0;
+}
+
+.error {
+    color: #b00020;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.badge.si {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge.no {
+    background: #f8d7da;
+    color: #721c24;
+}
